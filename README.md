@@ -16,8 +16,8 @@ The goal of the course is to instil practical skills needed for exploratory data
 08/10/2026 -  (**Meeting**) Presentation II.<br> 
 22/10/2026 -  (**Meeting**) Presentation III.<br>
 12/11/2026 -  (**Meeting**) Final Presentations I. <br>
-26/11/2026 -  (**Meeting** and report submission deadline)  Final Presentations II. or What can an AI Scientist do for you? Evaluation presentations<br>
-10/12/2026 - (**Meeting**) [Presentation of the reproduced works](4-ReproducedReport.md)
+26/11/2026 -  (**Meeting** and report submission deadline)  Final Presentations II.<br>
+10/12/2026 - (**Meeting**) [Presentation of the reproduced works](4-ReproducedReport.md) and Evaluation of AI Scientist platform(s)
    
  ## Timeline of the course
 
