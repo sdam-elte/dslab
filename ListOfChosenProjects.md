@@ -36,7 +36,7 @@
   * Student: Nóra Halász
   * Reproduces: Gábor Ligeti
 * 22 - [**Approximate Linear Representations of Nonlinear Dynamics**](Projects/22-Linear-Representations/)
-  * Located at ??
+  * Located at Kooplex /v/courses/2026-2026datasciencelab.assignments/Reproduction/
   * Consultant: David Visontai
   * Student: Gábor Ligeti
   * Reproduces: Krisztián Lukács
