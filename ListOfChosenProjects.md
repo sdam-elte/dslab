@@ -1,7 +1,7 @@
 ## List of projects, consultants and students
 
 * 01 - [**Detecting outliers and learning complex structures with large spectroscopic surveys**](Projects/01-astro_UMAP/)
-  * Located at ??
+  * Located at Kooplex /v/courses/2026-2026datasciencelab.assignments/Reproduction/
   * Consultant: Balázs Pál
   * Student: Máté Szilágyi
   * Reproduces: András Helyes
